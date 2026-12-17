@@ -1,1 +1,54 @@
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef5ed;
+    margin: 0;
+    color: #263b2a;
+}
 
+/* Cabeçalho */
+header {
+    background-color: #245c36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Área principal */
+main {
+    background-color: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Campos do formulário */
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+/* Botão */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background-color: #32834a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+}
